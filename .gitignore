@@ -1,0 +1,80 @@
+# ================= Java / Maven =================
+target/
+*.class
+*.jar
+*.war
+*.ear
+!.mvn/wrapper/maven-wrapper.jar
+.mvn/timing.properties
+
+# ================= IDE / 编辑器 =================
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+*.swp
+*.swo
+.settings/
+.project
+.classpath
+.factorypath
+
+# ================= 日志 =================
+logs/
+log/
+*.log
+*.log.*
+
+# ================= 敏感配置（绝不能提交）=================
+application-local.yml
+application-local.yaml
+application-local.properties
+*.local.yml
+.env
+.env.*
+secrets.properties
+*.pem
+*.p12
+*.jks
+# 但保留配置模板，方便别人（和面试官）知道要配什么
+!application-local.yml.example
+!*.example
+
+# ================= 数据库：sql 脚本要提交，导出的数据/备份不提交 =================
+# 说明：sql/01-schema.sql 这种设计脚本必须提交
+*.dump
+*dump*.sql
+*backup*.sql
+backup/
+dumps/
+data/
+*.ibd
+*.frm
+ibdata1
+*.sql.gz
+*.sql.zip
+
+# ================= 前端（第二版做页面时会出现）=================
+node_modules/
+dist/
+.vite/
+.cache/
+*.local
+
+# ================= 上传/临时文件 =================
+uploads/
+temp/
+tmp/
+*.tmp
+*.bak
+*.zip
+
+# ================= 系统文件 =================
+.DS_Store
+Thumbs.db
+desktop.ini
+*.lnk
+
+# ================= 操作系统生成 =================
+~$*
